@@ -125,6 +125,12 @@ Kaydedilen çizimler otomatik olarak proje içerisindeki `screenshots/` klasör�
 ### Çizim Uygulaması
 ![Çizim Uygulaması](screenshots/Ekran%20görüntüsü%202026-12-16%20154315.png)
 
+## Demo Videosu
+
+Air Canvas 2.0 uygulamasının çalışma videosuna aşağıdaki bağlantıdan ulaşabilirsiniz.
+
+[🎬 Demo Videosunu İzle](demo/AIR%20CANVAS%202.0%202026-12-17%2000-49-47.mp4)
+
 ## Geliştirici
 
 Yağmur Alphan
