@@ -111,6 +111,20 @@ Uygulama içerisindeki butonlar aracılığıyla da bu işlemlerin bir kısmı g
 
 Kaydedilen çizimler otomatik olarak proje içerisindeki `screenshots/` klasörüne PNG formatında kaydedilir.
 
+## 📸 Proje Ekran Görüntüleri
+
+### HSV Ayarları ve Renk Algılama
+![HSV Ayarları](screenshots/Ekran%20görüntüsü%202026-12-16%20153233.png)
+
+### Proje Arayüzü
+![Proje Arayüzü](screenshots/Ekran%20görüntüsü%202026-12-16%20153638.png)
+
+### Renk Algılama ve Takip
+![Renk Algılama](screenshots/Ekran%20görüntüsü%202026-12-16%20153949.png)
+
+### Çizim Uygulaması
+![Çizim Uygulaması](screenshots/Ekran%20görüntüsü%202026-12-16%20154315.png)
+
 ## Geliştirici
 
 Yağmur Alphan
